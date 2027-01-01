@@ -1,1 +1,14 @@
-{"versionCode": 121, "versionName": "2.20", "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64", "apkUrls": ["https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64", "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64", "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64", "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.20.apk.b64"], "sha256": "f9f68f554b71edf2da537a96eda014e5cba7ce2d9577ac40fca35beb3f921e80", "size": 4102132, "notes": "设置里新增外观：可从相册选背景图（目录/登录/搜索/设置页显示，播放和照片页不显示），背景图、列表卡片、文字不透明度都能拖滑杆自由调，实时预览，恢复默认一键还原。目录排序、默认清晰度、字幕开关和字号也都收进设置里。"}
+{
+ "versionCode": 121,
+ "versionName": "2.20",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64",
+ "apkUrls": [
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.20.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.20.apk.b64"
+ ],
+ "sha256": "108ae04cc80d1f6073b6bebf59932f5bb86c478ff8b5492b5ef2d7dbebe76767",
+ "size": 4113052,
+ "notes": "外观：设置里选背景图、背景/列表/文字透明度滑杆实时预览、恢复默认，散落设置收进设置页。刮削：目录右上角三个点「刮削此目录」（含子目录可选），按番号刮封面+标题+女优+标签，进度可见可取消，刮完瀑布封面墙，点封面直接走115播放，可切回普通列表。封面/NFO/简介全部只存手机本地，网盘文件不动。"
+}
