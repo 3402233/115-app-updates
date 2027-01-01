@@ -1,14 +1,14 @@
 {
- "versionCode": 123,
- "versionName": "2.22",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.22.apk.b64",
+ "versionCode": 124,
+ "versionName": "2.23",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.22.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.22.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.22.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.22.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.23.apk.b64"
  ],
- "sha256": "75359bce08e138e10b5ab596dc474a1e47ba5a2b1568c402da6f27746ce78902",
+ "sha256": "7866906a2ac52b7c2babbf2fe4e7301ec6204d20afc614d3ca9fe34bbb66b90b",
  "size": 3101173,
- "notes": "刮削一个刮全再下一个：封面/标题/女优/标签/简介/剧照逐项补全，缺哪项换网站补（JavBus→JavDB→DMM→Jav321），剧照真图存本地、点剧照看大图。已刮但资料不全的下次自动补刮。进度显示还缺什么、换哪个站，后台最小化不变。点标签打开所有带此标签的视频封面墙。"
+ "notes": "刮削顺序1 JavDB、2 JavBus、后DMM/Jav321兜底。一个刮全再下一个，缺项换站补、被拦自动换站，进度显示还缺什么换哪个站。剧照真图存本地点开大图，已刮不全自动补。封面墙竖版海报封面，点开信息页完整大图，两张不一样。点标签打开所有带此标签的视频。"
 }
