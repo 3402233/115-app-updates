@@ -1,14 +1,14 @@
 {
- "versionCode": 131,
- "versionName": "2.30",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
+ "versionCode": 132,
+ "versionName": "2.31",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.31.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.30.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.31.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.31.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.31.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.31.apk.b64"
  ],
- "sha256": "e44edb1b4c9872402b0b174a692e8b016b562a9e2e06153018fad80b05315b84",
- "size": 3113461,
- "notes": "缩略图补齐+刮削日志：blogjav同番号多帖逐个找预览图（START-315两帖都只有封面没预览图），没预览图自动换JavDB/JavBus/DMM补真剧照，DMM剧照改1前缀jp图，封面拼图不再充剧照（旧的自动删换），没剧照显示暂无剧照。刮削全过程进🧾日志：开始/番号/各站尝试结果/换站/存本地/还缺什么，中文带时间，可截图看问题。"
+ "sha256": "44188b10740435a99c4cec07bf1eface8147b146b2b46de1f72599e58f38d169",
+ "size": 3117557,
+ "notes": "简介剧情补齐+逐项确认：简介以前全缺是因为JavDB/JavBus详情页没剧情、只读og描述、DMM只当图床没抓商品页。现在DMM商品说明/MGStage作品介绍/Jav321/blogjav帖子逐站补简介，中文显示可展开，暂无简介明说。一个电影封面大图/标题/女优/头像/标签/简介剧情/高清剧照全部刮完逐项确认（日志+进度）再刮下一个，缺项换站补、补不到记日志下次自动补。缩略图要高清单张图，长条拼图低清图拒收换站补，日志记尺寸。封面必刮，blogjav封面也补。"
 }
