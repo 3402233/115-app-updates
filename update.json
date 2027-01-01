@@ -1,14 +1,14 @@
 {
- "versionCode": 134,
- "versionName": "2.33",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.33.apk.b64",
+ "versionCode": 136,
+ "versionName": "2.35",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.33.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.33.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.33.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.33.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.35.apk.b64"
  ],
- "sha256": "caeb5ee004401cd6b8119de98f75857cba182d862194a38082ecf047b5591948",
- "size": 3121653,
- "notes": "修简介和男演员：简介刮全文不截断（省略号截断的简介算没刮到，换站补全文；长简介分段翻译），点简介或点展开提示都能展开/收起全文；演职人员只看女优，男演员一个不留（以JavDB女优标记/JavBus女优框确认为准，blogjav等文字出演名单混入的男演员自动清掉，旧数据自动清理）。"
+ "sha256": "e7941fc6567c9758e191e3b60190f83576ba2fba03cba4c3e4d687b105445cfc",
+ "size": 3125749,
+ "notes": "含v2.34全部修复。简介网址/下载链接不再当剧情（YRZ-031简介是网址，旧污染自动清换站补真简介；JavDB短评规则也不当简介）；女优头像逐站补（JavDB/JavBus/blogjav搜索，日志记每站结果，没刮到不算齐全下次补）；剧照封面拼图拒收（封面同图/HLIC/番号命名图不算剧照，旧拼图删掉逐站补高清单张，缺剧照不算刮完）；封面逐站补，实在没有剧照首图/播放截图兜底不留空白。"
 }
