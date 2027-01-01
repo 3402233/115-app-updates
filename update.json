@@ -1,14 +1,14 @@
 {
- "versionCode": 129,
- "versionName": "2.28",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.28.apk.b64",
+ "versionCode": 130,
+ "versionName": "2.29",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.28.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.28.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.28.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.28.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.29.apk.b64"
  ],
- "sha256": "6c1bda62bb322b49ac4fc44b1d2acd701c6e1844ba223f6ce5ac2c2f6ff495ea",
+ "sha256": "cb36461bc5cc2525b1090309ebf03796bce8620afa1737c20fe66230e48538b5",
  "size": 3109365,
- "notes": "修刮削三处污染：灰色NOW PRINTING占位图不再当封面（下载时按灰度识别拒收、换站补真封面，已刮占位图下次刮自动删掉补刮）；标签只取详情页标签字段，导航分类（無碼/歐美/FC2/動漫等）过滤、旧污染标签自动清理；演职人员只显示女优，男演员彻底过滤、旧数据自动清理。女优真头像、封面点击、点标签、点头像墙不变。"
+ "notes": "剧照和缩略图优先从 blogjav.net 按番号刮（详情页多格预览图/单张大图剧照，逐张存本地，信息页剧照区显示）；blogjav 刮不到再换 JavDB/JavBus/DMM 补。其他资料顺序不变（JavDB→JavBus→DMM→Jav321）。以前刮的剧照不是 blogjav 预览图的，下次刮此目录自动补换。一个刮全再下一个、后台最小化、只存本地不变。"
 }
