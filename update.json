@@ -1,14 +1,14 @@
 {
- "versionCode": 124,
- "versionName": "2.23",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
+ "versionCode": 125,
+ "versionName": "2.24",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.23.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.23.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.24.apk.b64"
  ],
- "sha256": "7866906a2ac52b7c2babbf2fe4e7301ec6204d20afc614d3ca9fe34bbb66b90b",
- "size": 3101173,
- "notes": "刮削顺序1 JavDB、2 JavBus、后DMM/Jav321兜底。一个刮全再下一个，缺项换站补、被拦自动换站，进度显示还缺什么换哪个站。剧照真图存本地点开大图，已刮不全自动补。封面墙竖版海报封面，点开信息页完整大图，两张不一样。点标签打开所有带此标签的视频。"
+ "sha256": "86e3ff835b0e7d381554faab45b6a75b91c851feb7d0a08887115bf6c06aedbb",
+ "size": 3105269,
+ "notes": "封面墙排序可以自己选：默认按刮削时间、最先刮的在最上面，也可按文件大小、名称、发行日期排，选了会记住。目录右上角三个点的排序和设置里的「封面墙排序」都能选。普通目录排序不变。补刮不改变首次刮削时间，顺序不乱。"
 }
