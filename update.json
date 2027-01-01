@@ -1,14 +1,14 @@
 {
- "versionCode": 125,
- "versionName": "2.24",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
+ "versionCode": 126,
+ "versionName": "2.25",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.24.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.24.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.25.apk.b64"
  ],
- "sha256": "86e3ff835b0e7d381554faab45b6a75b91c851feb7d0a08887115bf6c06aedbb",
+ "sha256": "93bf959fb065ea2f22765f09aa44ac76829bfd2c01d69c6b529142ebe4361ab8",
  "size": 3105269,
- "notes": "封面墙排序可以自己选：默认按刮削时间、最先刮的在最上面，也可按文件大小、名称、发行日期排，选了会记住。目录右上角三个点的排序和设置里的「封面墙排序」都能选。普通目录排序不变。补刮不改变首次刮削时间，顺序不乱。"
+ "notes": "修封面墙点封面打不开介绍：封面卡片直接绑点击，点封面稳定打开文件信息页（大图、标题、标签、简介、演职人员、剧照、类似作品），标签墙和类似作品点封面同样能开，返回位置不丢。封面墙排序、点标签、播放按钮不变。"
 }
