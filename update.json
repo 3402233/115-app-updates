@@ -1,14 +1,14 @@
 {
- "versionCode": 126,
- "versionName": "2.25",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
+ "versionCode": 127,
+ "versionName": "2.26",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.25.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.25.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.26.apk.b64"
  ],
- "sha256": "93bf959fb065ea2f22765f09aa44ac76829bfd2c01d69c6b529142ebe4361ab8",
+ "sha256": "736ac7844e196efa865ec8a7ca47c0a7677e85ba8097b1a8d10ae0582a30c62d",
  "size": 3105269,
- "notes": "修封面墙点封面打不开介绍：封面卡片直接绑点击，点封面稳定打开文件信息页（大图、标题、标签、简介、演职人员、剧照、类似作品），标签墙和类似作品点封面同样能开，返回位置不丢。封面墙排序、点标签、播放按钮不变。"
+ "notes": "刮削加演员头像：刮削时一并刮女优头像存手机本地（按演员名缓存复用，同一演员不重复下载），信息页演职人员显示真头像，点头像/演员名打开此演员所有本地已刮视频的封面墙。以前刮过只有名字没头像的，下次刮削自动补头像。头像刮不到保留占位、换站补，不卡死。封面点击打开介绍、点标签、排序不变。"
 }
