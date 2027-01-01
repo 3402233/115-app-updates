@@ -1,14 +1,14 @@
 {
- "versionCode": 127,
- "versionName": "2.26",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
+ "versionCode": 128,
+ "versionName": "2.27",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.27.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.26.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.26.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.27.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.27.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.27.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.27.apk.b64"
  ],
- "sha256": "736ac7844e196efa865ec8a7ca47c0a7677e85ba8097b1a8d10ae0582a30c62d",
- "size": 3105269,
- "notes": "刮削加演员头像：刮削时一并刮女优头像存手机本地（按演员名缓存复用，同一演员不重复下载），信息页演职人员显示真头像，点头像/演员名打开此演员所有本地已刮视频的封面墙。以前刮过只有名字没头像的，下次刮削自动补头像。头像刮不到保留占位、换站补，不卡死。封面点击打开介绍、点标签、排序不变。"
+ "sha256": "cd735f186058d8d7703a6035cb694ad6124bec5d9b82d7cb4f7671d7374a3b7c",
+ "size": 3109365,
+ "notes": "修刮削误解析：演职人员只显示女优，JavDB导航分类（有碼/無碼/歐美）和粉色JAV.APP标志图不再被刮成演员/头像/剧照。演员只取详情页演员字段、只留女优；剧照只取真剧照。以前刮错的本地数据下次刮削自动清理并补刮真头像真剧照，不用清缓存。封面点击、点标签、点头像墙不变。"
 }
