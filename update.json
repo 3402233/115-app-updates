@@ -1,14 +1,14 @@
 {
- "versionCode": 130,
- "versionName": "2.29",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
+ "versionCode": 131,
+ "versionName": "2.30",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.29.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.29.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.30.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.30.apk.b64"
  ],
- "sha256": "cb36461bc5cc2525b1090309ebf03796bce8620afa1737c20fe66230e48538b5",
- "size": 3109365,
- "notes": "剧照和缩略图优先从 blogjav.net 按番号刮（详情页多格预览图/单张大图剧照，逐张存本地，信息页剧照区显示）；blogjav 刮不到再换 JavDB/JavBus/DMM 补。其他资料顺序不变（JavDB→JavBus→DMM→Jav321）。以前刮的剧照不是 blogjav 预览图的，下次刮此目录自动补换。一个刮全再下一个、后台最小化、只存本地不变。"
+ "sha256": "e44edb1b4c9872402b0b174a692e8b016b562a9e2e06153018fad80b05315b84",
+ "size": 3113461,
+ "notes": "缩略图补齐+刮削日志：blogjav同番号多帖逐个找预览图（START-315两帖都只有封面没预览图），没预览图自动换JavDB/JavBus/DMM补真剧照，DMM剧照改1前缀jp图，封面拼图不再充剧照（旧的自动删换），没剧照显示暂无剧照。刮削全过程进🧾日志：开始/番号/各站尝试结果/换站/存本地/还缺什么，中文带时间，可截图看问题。"
 }
