@@ -1,14 +1,14 @@
 {
- "versionCode": 136,
- "versionName": "2.35",
- "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
+ "versionCode": 138,
+ "versionName": "2.37",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.37.apk.b64",
  "apkUrls": [
-  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
-  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
-  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.35.apk.b64",
-  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.35.apk.b64"
+  "https://cdn.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.37.apk.b64",
+  "https://testingcf.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.37.apk.b64",
+  "https://gcore.jsdelivr.net/gh/3402233/115-app-updates@main/115player-v2.37.apk.b64",
+  "https://raw.githubusercontent.com/3402233/115-app-updates/main/115player-v2.37.apk.b64"
  ],
- "sha256": "e7941fc6567c9758e191e3b60190f83576ba2fba03cba4c3e4d687b105445cfc",
+ "sha256": "b5ecf1aeb73615055c51b7edc7b69b74a5292ac4dab2cef1788a9c5809438110",
  "size": 3125749,
- "notes": "含v2.34全部修复。简介网址/下载链接不再当剧情（YRZ-031简介是网址，旧污染自动清换站补真简介；JavDB短评规则也不当简介）；女优头像逐站补（JavDB/JavBus/blogjav搜索，日志记每站结果，没刮到不算齐全下次补）；剧照封面拼图拒收（封面同图/HLIC/番号命名图不算剧照，旧拼图删掉逐站补高清单张，缺剧照不算刮完）；封面逐站补，实在没有剧照首图/播放截图兜底不留空白。"
+ "notes": "含v2.36全部修复。简介站点口号/分类导航不再当剧情（YRZ-031简介是blogjav口号Jav Exclusively For You/AV Censored分类/Posted in，旧污染自动清换站补真简介）；blogjav只取正文剧情段，页眉页脚分类侧栏排除；简介HTML属性残片/网址/短评规则也不当剧情，刮不到显示暂无简介。"
 }
